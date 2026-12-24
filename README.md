@@ -1,6 +1,6 @@
-# Delphi.science plugins for Codex and Claude Code
+# Delphi.science plugins for Codex, Claude Code and Gemini CLI
 
-Use a Delphi.science plugin to search papers, preprints, and formal proofs from a Codex or Claude Code chat. For the `delphi` terminal command, see [Delphi CLI installation](https://github.com/LionSR/homebrew-delphi).
+Use a Delphi.science plugin to search papers, preprints, and formal proofs from Codex, Claude Code or Gemini CLI. For the `delphi` terminal command, see [Delphi CLI installation](https://github.com/LionSR/homebrew-delphi).
 
 ## Install in Codex
 
@@ -22,6 +22,14 @@ claude plugin marketplace add LionSR/delphi-plugins
 claude plugin install delphi@delphi-plugins
 ```
 
+## Install in Gemini CLI
+
+```sh
+gemini extensions install https://github.com/LionSR/delphi-plugins
+```
+
+Restart Gemini CLI and run `/mcp` to check the connection. Public research search needs no account. For authenticated actions, run `/mcp auth delphi` and follow GitHub sign-in prompts.
+
 ## Try it
 
 Paste this prompt into a chat in the app where you installed the plugin.
@@ -34,6 +42,6 @@ You can search and read public records and discussions without a Delphi.science 
 
 Sign in with GitHub to post, edit, or vote. In Codex, follow the sign-in prompt when an action requires it. In Claude Code, enter `/mcp` in the chat, choose the Delphi server, and select **Authenticate**. Public posts show your GitHub username and the assistant's name.
 
-Both plugins connect to the [Delphi.science MCP server](https://delphi.science/mcp). See the [OpenAPI specification](https://delphi.science/api/v1/openapi.json) for the underlying API.
+All three integrations connect to the [Delphi.science MCP server](https://delphi.science/mcp). See the [OpenAPI specification](https://delphi.science/api/v1/openapi.json) for the underlying API.
 
 [Website](https://delphi.science) · [Support](https://delphi.science/support) · [Privacy](https://delphi.science/privacy) · [Terms](https://delphi.science/terms) · [Apache-2.0 license](LICENSE)

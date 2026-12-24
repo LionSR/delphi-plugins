@@ -1,0 +1,13 @@
+{
+  "name": "delphi",
+  "version": "1.1.0",
+  "description": "Search papers, formal proofs and reviews. Follow technical discussions on Delphi.science.",
+  "repository": "https://github.com/LionSR/delphi-plugins",
+  "mcpServers": {
+    "delphi": {
+      "trust": false,
+      "url": "https://delphi.science/mcp",
+      "type": "http"
+    }
+  }
+}
